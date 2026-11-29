@@ -13,6 +13,7 @@
 ## 2. 시스템 구성
 ### [SW 상위 설계서](#sw-상위-설계서)
 
+### 시스템 흐름도
 <img width="1672" height="941" alt="임베디드 시스템 제어 구조도" src="https://github.com/user-attachments/assets/6fea41e2-f637-4815-8605-e1e853ad1c97" />
 
 <img width="1376" height="768" alt="Gemini_Generated_Image_b9wraib9wraib9wr" src="https://github.com/user-attachments/assets/cc62f7e8-3d50-4bc6-a6cd-d7c1e86260c3" />
