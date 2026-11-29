@@ -11,10 +11,14 @@
 버튼과 UART통신을 이용해 모터의 속도와 방향을 조절하고 현재 속도를 BUT_EXT보드의 8개의 LED를 이용해 표현합니다.
 
 ## 2. 시스템 구성
+### [SW 상위 설계서](#sw-상위-설계서)
 
-### [시스템 구성](#sw-상위-설계서)
+<img width="1672" height="941" alt="임베디드 시스템 제어 구조도" src="https://github.com/user-attachments/assets/6fea41e2-f637-4815-8605-e1e853ad1c97" />
 
-### [시스템 흐름도]()
+<img width="1376" height="768" alt="Gemini_Generated_Image_b9wraib9wraib9wr" src="https://github.com/user-attachments/assets/cc62f7e8-3d50-4bc6-a6cd-d7c1e86260c3" />
+
+<img width="1349" height="736" alt="Gemini_Generated_Image_y8fr8y8fr8y8fr8y" src="https://github.com/user-attachments/assets/152e5341-9359-4af7-a218-346bd80c18f1" />
+
 
 ### 부품 구성도
 | 부품 | 역할 |
